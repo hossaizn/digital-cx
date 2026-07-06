@@ -57,6 +57,10 @@
   .hero .lede { margin-top: 24px; max-width: 60ch; font-size: 1.22rem; color: var(--ink-soft); line-height: 1.5; }
   .note { margin-top: 30px; max-width: 66ch; border-left: 2px solid var(--accent); padding: 4px 0 4px 18px; }
   .note p { font-size: 0.95rem; color: var(--muted); line-height: 1.5; }
+  .herobtn { display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; background: var(--accent); color: #fff; font-family: "JetBrains Mono", monospace; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; padding: 14px 22px; border-radius: 6px; text-decoration: none; transition: all .2s ease; }
+  .herobtn:hover { background: var(--accent-2); transform: translateY(-2px); }
+  .herobtn .arw { font-size: 0.95rem; transition: transform .2s ease; }
+  .herobtn:hover .arw { transform: translateY(3px); }
 
   /* journey stepper */
   .journey { display: flex; align-items: stretch; gap: 0; margin-top: 50px; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--card); }
@@ -132,6 +136,7 @@
   @media (max-width: 720px){ .delivery { grid-template-columns: 1fr; gap: 26px; } }
 
   /* proof: this isn't theory */
+  #proof { scroll-margin-top: 68px; }
   .proofs { margin-top: 44px; border-top: 2px solid var(--ink); }
   .pf { display: grid; grid-template-columns: 210px 1fr; gap: 34px; padding: 30px 0; border-bottom: 1px solid var(--rule); }
   .pf .k { color: var(--accent); padding-top: 3px; }
@@ -174,6 +179,7 @@
     <span class="eyebrow mono">An illustrative work sample</span>
     <h1>Turning a forklift search into a dealer conversation.</h1>
     <p class="lede">The manufacturer-to-dealer handoff, worked the way I would as your Digital CX analyst: from the opportunity, to user stories and acceptance criteria, to the KPIs and a backlog ready for planning.</p>
+    <a class="herobtn" href="#proof"><span>See the real product work I've shipped</span><span class="arw">&#8595;</span></a>
     <div class="note">
       <p>Built from the public job description and the public customer journey. No internal TMHNA data is used, and no numbers are invented. The scenario is a demonstration of craft. The real work would start from your data, platforms, and dealers.</p>
     </div>
@@ -320,7 +326,7 @@
 </section>
 
 <!-- 06 this isn't theory -->
-<section style="background:var(--card); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);">
+<section id="proof" style="background:var(--card); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);">
   <div class="wrap">
     <div class="kicker"><span class="n mono">06</span><span class="t mono">This isn't theory</span></div>
     <h2 class="sec-title">The same craft, on a product I shipped.</h2>
